@@ -1,0 +1,11 @@
+--- a/controls.py
++++ b/controls.py
+@@ -92,7 +92,7 @@
+         status, output = run(check, faulty, timeout)
+     if status == 0:
+         return MISSED, "the check passes with the fault in place"
+-    if absent := [reason for reason in control["reason"] if reason not in output]:
++    if absent := [reason for reason in control["reason"] if False]:
+         return OTHER, f"not in the output: {absent[0]} (it says: {telling_line(output)})"
+     return CAUGHT, "; ".join(control["reason"])
+ 

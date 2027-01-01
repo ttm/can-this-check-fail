@@ -1,0 +1,5 @@
+# A check that passes with the fault in place is reported as proved.
+check:  python3 test_controls.py
+fault:  missed-counts-as-caught.patch
+reason: FAIL: test_missed
+origin: invented, to test this tool

@@ -1,0 +1,8 @@
+dcmstack==0.9.0
+etelemetry==0.3.1
+filelock==4.7.0
+nibabel==5.5.0
+nipype==1.12.0
+numpy==2.6.0
+pydicom==3.0.2
+pytest==9.2.0

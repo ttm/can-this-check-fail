@@ -1,0 +1,10 @@
+--- a/controls.py
++++ b/controls.py
+@@ -45,7 +45,6 @@
+     """Return the exit status (None after a timeout) and everything the command printed."""
+     # Git sets variables such as GIT_DIR inside hooks. They would point at the wrong repository.
+     env = {key: value for key, value in os.environ.items() if not key.startswith("GIT_")}
+-    env["GIT_CEILING_DIRECTORIES"] = str(folder.parent)
+     try:
+         done = subprocess.run(
+             command, cwd=folder, env=env, timeout=timeout, stdin=subprocess.DEVNULL,

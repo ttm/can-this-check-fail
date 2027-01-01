@@ -1,0 +1,5 @@
+# The runner accepts a failure without looking for the stated reason.
+check:  python3 test_controls.py
+fault:  any-failure-counts-as-caught.patch
+reason: FAIL: test_failed_for_another_reason
+origin: invented, to test this tool

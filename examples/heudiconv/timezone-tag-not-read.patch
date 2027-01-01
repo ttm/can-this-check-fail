@@ -1,0 +1,11 @@
+--- a/heudiconv/dicoms.py
++++ b/heudiconv/dicoms.py
+@@ -654,8 +654,6 @@
+     "AcquisitionDateTime",
+     "SeriesDate",
+     "SeriesTime",
+-    # makes the datetimes timezone-aware, so they must be read consistently
+-    "TimezoneOffsetFromUTC",
+     "AcquisitionNumber",
+     "TemporalPositionIdentifier",
+ ]

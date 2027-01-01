@@ -1,0 +1,6 @@
+# The time in the JSON file is read without the timezone of the scan, so the two cannot be compared.
+check:  python -m pytest heudiconv/tests/test_bids.py::test_check_acq_time_congruency
+fault:  sidecar-time-without-timezone.patch
+reason: TypeError: can't subtract offset-naive and offset-aware datetimes
+reason: 5 failed
+origin: https://github.com/nipy/heudiconv/pull/877

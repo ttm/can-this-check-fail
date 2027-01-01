@@ -1,0 +1,6 @@
+# The timezone is not among the DICOM tags that are read, so the scan times come out without it.
+check:  python -m pytest heudiconv/tests/test_dicoms.py::test_get_file_timings_times
+fault:  timezone-tag-not-read.patch
+reason: FAILED heudiconv/tests/test_dicoms.py::test_get_file_timings_times[+0100]
+reason: 1 failed
+origin: https://github.com/nipy/heudiconv/pull/877
